@@ -3,14 +3,74 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>3D Гонки: Бесконечная Трасса и Город</title>
+    <title>Диас | Flutter & Dart Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<body>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<body class="tech-grid-background">
     
-    <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
-    
-    <script type="module" src="src/main.js"></script> 
+    <header class="header">
+        <div class="container">
+            <h1 class="header-title">ДИАС</h1>
+            <p class="header-subtitle">MOBILE DEV // FLUTTER // API INTEGRATOR</p>
+            <div class="contact-links">
+                <a href="ВАША_ССЫЛКА_НА_GITHUB" target="_blank" class="link-btn neon-btn github"><i class="fab fa-github"></i> GitHub</a>
+                <a href="mailto:ВАША_ПОЧТА@example.com" class="link-btn neon-btn email"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">ОБЗОР</h2>
+            <p class="content-text">
+                Я начинающий разработчик, специализирующийся на **Flutter** и **Dart**. Фокус на создании кроссплатформенных приложений, требующих **работы с картами** и **серверной интеграцией**. Уверенно владею созданием **API на PHP** для обработки и безопасного сохранения данных в **MySQL**.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">СТЕК</h2>
+            <div class="skills-grid">
+                <div class="skill-item neon-chip"><i class="fas fa-mobile-alt"></i> Flutter & Dart</div>
+                <div class="skill-item neon-chip"><i class="fas fa-network-wired"></i> HTTP API Integration</div>
+                <div class="skill-item neon-chip"><i class="fas fa-map-marked-alt"></i> Geospatial Data</div>
+                <div class="skill-item neon-chip"><i class="fab fa-php"></i> PHP API</div>
+                <div class="skill-item neon-chip"><i class="fas fa-database"></i> MySQL / SQL</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">ПРОЕКТЫ</h2>
+            
+            <div class="project-card neon-card">
+                <h3>[QADAM] Job Finder Map</h3>
+                <p class="project-role">Стек: Flutter, Dart, HTTP POST, PHP, MySQL.</p>
+                <p>
+                    Мобильное приложение для поиска работы на карте. Проект включает разработку форм, отправку данных на локальный сервер XAMPP и динамическое центрирование карты. Реализован полный цикл взаимодействия между мобильным клиентом и базой данных.
+                </p>
+                <a href="ВАША_ССЫЛКА_НА_РЕПОЗИТОРИЙ_QADAM" target="_blank" class="project-link">VIEW CODE ></a>
+            </div>
+            
+            <div class="project-card neon-card">
+                <h3>API (Автосервис)</h3>
+                <p class="project-role">Стек: PHP, MySQL, Безопасная обработка данных.</p>
+                <p>
+                    Разработка скрипта PHP, который безопасно принимает JSON-данные от мобильного приложения, очищает их и сохраняет в базе данных MySQL. Использованы Prepared Statements для защиты от SQL-инъекций.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>// STATUS: ONLINE // &copy; 2025</p>
+        </div>
+    </footer>
+
 </body>
 </html>

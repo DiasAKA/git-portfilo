@@ -1,0 +1,174 @@
+/* style.css (Сетка и Неоновый Контраст) */
+
+:root {
+    --primary-neon: #00ffaa; /* Яркий Неоновый Зеленый (Tech Vibe) */
+    --background-dark: #121212; /* Черный */
+    --text-light: #f0f0f0; /* Светлый текст */
+    --grid-line: rgba(0, 255, 170, 0.1); /* Прозрачная сетка */
+    --card-bg: #1e1e1e;
+}
+
+/* --- СЕТЧАТЫЙ ФОН --- */
+.tech-grid-background {
+    background-color: var(--background-dark);
+    /* Создаем фон из двух пересекающихся линий */
+    background-image: 
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 50px 50px; /* Размер ячеек сетки */
+    min-height: 100vh;
+}
+
+/* --- ОБЩИЕ СТИЛИ --- */
+body {
+    font-family: 'Roboto Mono', monospace; /* Моноширинный шрифт */
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+.container { max-width: 900px; margin: auto; padding: 0 20px; }
+.section { padding: 80px 0; text-align: center; }
+
+/* 1. НЕОНОВЫЙ ТЕКСТ */
+.header-title, .header-subtitle, .section-title {
+    text-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+    color: var(--primary-neon);
+    font-family: 'Major Mono Display', monospace; /* Уникальный шрифт для заголовков */
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.header {
+    padding: 100px 0 60px;
+    text-align: center;
+}
+
+.header-title {
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-bottom: 40px;
+}
+
+/* 2. НЕОНОВЫЕ КНОПКИ */
+.link-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 2px;
+    margin: 0 10px;
+    font-weight: 700;
+    transition: all 0.3s;
+    background-color: transparent;
+    border: 2px solid var(--primary-neon);
+    color: var(--primary-neon);
+}
+
+.neon-btn:hover {
+    background-color: var(--primary-neon);
+    color: var(--background-dark);
+    box-shadow: 0 0 20px var(--primary-neon);
+    transform: translateY(-2px);
+}
+
+/* --- СЕКЦИИ --- */
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    /* Добавляем символическое подчеркивание */
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--primary-neon);
+    display: inline-block;
+}
+
+.about-section p {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: left;
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 5px;
+    border: 1px solid var(--grid-line);
+}
+
+/* 3. ЧИПЫ НАВЫКОВ */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.neon-chip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    background-color: #222;
+    border: 1px solid var(--primary-neon);
+    color: var(--primary-neon);
+    box-shadow: 0 0 5px rgba(0, 255, 170, 0.4);
+}
+
+.neon-chip:hover {
+    background-color: var(--primary-neon);
+    color: var(--background-dark);
+    box-shadow: 0 0 15px var(--primary-neon);
+    transform: scale(1.05);
+}
+
+/* 4. КАРТОЧКИ ПРОЕКТОВ */
+.project-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--primary-neon);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    text-align: left;
+    box-shadow: 0 0 10px rgba(0, 255, 170, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5), 0 0 25px var(--primary-neon);
+}
+
+.project-card h3 {
+    color: var(--primary-neon);
+    font-family: 'Major Mono Display', monospace;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--primary-neon);
+    text-decoration: none;
+    margin-top: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid var(--primary-neon);
+    transition: color 0.3s;
+}
+
+.project-link:hover {
+    color: var(--text-light);
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #0d0d0d;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    color: var(--primary-neon);
+    text-align: center;
+    border-top: 2px solid var(--primary-neon);
+}
